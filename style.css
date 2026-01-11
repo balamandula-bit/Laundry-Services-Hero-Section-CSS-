@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.navlinks {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  height: calc(100vh - 70px);
+}
+
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 40%;
+  max-width: 500px;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  max-width: 500px;
+}
+
+.right img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.logo {
+  color: rgba(195, 33, 117, 0.863);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.username {
+  background-color: rgba(251, 31, 145, 0.412);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.left h1 {
+  color: rgba(195, 33, 117, 0.863) ;
+   margin-bottom: 0;
+  
+}
+.left h1 {
+  margin-bottom: 0;
+}
+
+.left p {
+  text-align: justify;
+  color: rgb(33, 33, 183);
+  margin-top: 0;
+}
+.bookbutton{
+  color: white;
+  background-color: rgba(163, 21, 94, 0.914);
+  width: fit-content;
+  border: 1px solid;
+  border-radius: 15px;
+  padding: 15px 20px;
+}
+
+
+
